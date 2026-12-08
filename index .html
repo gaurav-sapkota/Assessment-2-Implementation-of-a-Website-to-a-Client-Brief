@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover New Zealand with Travel NZ. Explore beautiful destinations and tours.">
+    <title>Travel NZ | Discover New Zealand</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Travel NZ home">Travel <span>NZ</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+            <a class="active" href="index.html">Home</a>
+            <a href="tour.html">Tour</a>
+            <a href="about.html">About us</a>
+            <a href="contact.html">Contact us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero home-hero" aria-label="Featured New Zealand destinations">
+            <div class="hero-slide active" style="--hero-image: url('https://images.unsplash.com/photo-1507699622108-4be3c6e4f5a5?auto=format&fit=crop&w=1800&q=85')">
+                <div class="hero-content">
+                    <p class="eyebrow">Welcome to Aotearoa</p>
+                    <h1>Discover New Zealand</h1>
+                    <p>Explore beautiful places, unforgettable views and memorable experiences.</p>
+                    <a class="button button-orange" href="tour.html">Explore tours</a>
+                </div>
+            </div>
+            <div class="hero-slide" style="--hero-image: url('https://images.unsplash.com/photo-1469521669194-babb45599def?auto=format&fit=crop&w=1800&q=85')">
+                <div class="hero-content">
+                    <p class="eyebrow">Find your next adventure</p>
+                    <h1>Make memories here</h1>
+                    <p>From peaceful lakes to exciting outdoor adventures, there is something for everyone.</p>
+                    <a class="button button-orange" href="tour.html">View our tours</a>
+                </div>
+            </div>
+            <div class="hero-slide" style="--hero-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1800&q=85')">
+                <div class="hero-content">
+                    <p class="eyebrow">Your journey starts here</p>
+                    <h1>Experience the beauty</h1>
+                    <p>Discover New Zealand's natural landscapes and welcoming places.</p>
+                    <a class="button button-orange" href="tour.html">Explore tours</a>
+                </div>
+            </div>
+            <button class="slide-control slide-prev" type="button" aria-label="Previous slide">&#10094;</button>
+            <button class="slide-control slide-next" type="button" aria-label="Next slide">&#10095;</button>
+            <div class="slide-dots" aria-label="Choose a slide">
+                <button class="slide-dot active" type="button" aria-label="Show slide 1"></button>
+                <button class="slide-dot" type="button" aria-label="Show slide 2"></button>
+                <button class="slide-dot" type="button" aria-label="Show slide 3"></button>
+            </div>
+        </section>
+
+    </main>
+</body>
+</html>
